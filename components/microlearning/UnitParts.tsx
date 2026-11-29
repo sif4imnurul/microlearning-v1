@@ -215,9 +215,8 @@ export function ScenarioBriefingStrip({
                         {referenceLabel}
                     </p>
                     <p
-                        className={`mt-1 text-sm font-semibold leading-snug [overflow-wrap:anywhere] ${
-                            isOfficial ? "text-signal-safe" : "text-ink-brand"
-                        } ${referenceMono ? "font-mono" : ""}`}
+                        className={`mt-1 text-sm font-semibold leading-snug [overflow-wrap:anywhere] ${isOfficial ? "text-signal-safe" : "text-ink-brand"
+                            } ${referenceMono ? "font-mono" : ""}`}
                     >
                         {referenceValue}
                     </p>
@@ -304,16 +303,14 @@ export function VerdictHeader({
 }) {
     return (
         <div
-            className={`flex items-start gap-3.5 border-b border-border-subtle px-5 py-5 sm:px-7 ${
-                isCorrect ? "bg-[#ECFDF5]/80" : "bg-[#FFFBEB]/90"
-            }`}
+            className={`flex items-start gap-3.5 border-b border-border-subtle px-5 py-5 sm:px-7 ${isCorrect ? "bg-[#ECFDF5]/80" : "bg-[#FFFBEB]/90"
+                }`}
         >
             <span
-                className={`mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full border ${
-                    isCorrect
-                        ? "border-signal-safe-border bg-white text-signal-safe"
-                        : "border-signal-caution-border bg-white text-signal-caution"
-                }`}
+                className={`mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full border ${isCorrect
+                    ? "border-signal-safe-border bg-white text-signal-safe"
+                    : "border-signal-caution-border bg-white text-signal-caution"
+                    }`}
                 aria-hidden="true"
             >
                 {isCorrect ? (
@@ -324,16 +321,14 @@ export function VerdictHeader({
             </span>
             <div className="min-w-0">
                 <p
-                    className={`text-base font-semibold leading-snug ${
-                        isCorrect ? "text-signal-safe" : "text-signal-caution"
-                    }`}
+                    className={`text-base font-semibold leading-snug ${isCorrect ? "text-signal-safe" : "text-signal-caution"
+                        }`}
                 >
                     {title}
                 </p>
                 <p
-                    className={`mt-1 text-sm leading-relaxed ${
-                        isCorrect ? "text-[#064E3B]" : "text-[#78350F]"
-                    }`}
+                    className={`mt-1 text-sm leading-relaxed ${isCorrect ? "text-[#064E3B]" : "text-[#78350F]"
+                        }`}
                 >
                     {subtitle}
                 </p>
@@ -441,11 +436,10 @@ export function PostDecisionStepper({
                             tabIndex={activeStep === 1 ? 0 : -1}
                             onClick={() => switchStep(1)}
                             onKeyDown={handleTabKeyDown}
-                            className={`min-h-11 rounded-lg px-3 py-2 text-center text-xs font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink-brand sm:px-4 sm:text-sm ${
-                                activeStep === 1
-                                    ? "bg-ink-brand text-white shadow-xs"
-                                    : "text-ink-secondary hover:bg-white/70 hover:text-ink-primary"
-                            }`}
+                            className={`min-h-11 rounded-lg px-3 py-2 text-center text-xs font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink-brand sm:px-4 sm:text-sm ${activeStep === 1
+                                ? "bg-ink-brand text-white shadow-xs"
+                                : "text-ink-secondary hover:bg-white/70 hover:text-ink-primary"
+                                }`}
                         >
                             {step1Label}
                         </button>
@@ -460,11 +454,10 @@ export function PostDecisionStepper({
                             tabIndex={activeStep === 2 ? 0 : -1}
                             onClick={() => switchStep(2)}
                             onKeyDown={handleTabKeyDown}
-                            className={`min-h-11 rounded-lg px-3 py-2 text-center text-xs font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink-brand sm:px-4 sm:text-sm ${
-                                activeStep === 2
-                                    ? "bg-ink-brand text-white shadow-xs"
-                                    : "text-ink-secondary hover:bg-white/70 hover:text-ink-primary"
-                            }`}
+                            className={`min-h-11 rounded-lg px-3 py-2 text-center text-xs font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink-brand sm:px-4 sm:text-sm ${activeStep === 2
+                                ? "bg-ink-brand text-white shadow-xs"
+                                : "text-ink-secondary hover:bg-white/70 hover:text-ink-primary"
+                                }`}
                         >
                             {step2Label}
                         </button>

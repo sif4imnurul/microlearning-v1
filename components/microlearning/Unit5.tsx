@@ -133,34 +133,35 @@ export default function Unit5({
                 referenceTone="neutral"
             />
 
-
             {/* Hint: Pengenalan MFA */}
-            <div className="mt-4 rounded-xl border border-blue-200 bg-blue-50 p-4">
-                <div className="flex items-center gap-2">
-                    <span aria-hidden="true">💡</span>
-                    <p className="text-sm font-semibold text-blue-900">
-                        Kenali istilah: MFA
-                    </p>
-                </div>
-
-                <p className="mt-2 text-sm leading-relaxed text-blue-900">
-                    MFA (Multi-Factor Authentication) adalah
-                    metode keamanan yang membutuhkan verifikasi
-                    tambahan selain password untuk memastikan
-                    bahwa Anda benar-benar pemilik akun.
+            <div className="mt-6 border-y border-border-subtle py-4">
+                <p className="text-xs font-semibold uppercase tracking-wider text-ink-secondary">
+                    Istilah penting
                 </p>
 
-                <p className="mt-2 text-sm leading-relaxed text-blue-900">
-                    <strong>Contoh:</strong> Setelah memasukkan
-                    password, Anda diminta menyetujui notifikasi
-                    login melalui ponsel.
+                <h3 className="mt-2 text-base font-semibold text-ink-brand">
+                    Multi-Factor Authentication (MFA)
+                </h3>
+
+                <p className="mt-2 text-sm leading-relaxed text-ink-secondary">
+                    MFA adalah metode keamanan yang membutuhkan verifikasi
+                    tambahan selain password untuk memastikan bahwa Anda
+                    benar-benar pemilik akun.
                 </p>
 
-                <p className="mt-2 text-sm font-medium text-blue-900">
-                    Ingat: Setujui hanya permintaan login yang
-                    memang Anda mulai sendiri.
+                <p className="mt-3 text-sm leading-relaxed text-ink-secondary">
+                    <strong className="font-semibold text-ink-primary">
+                        Contoh:
+                    </strong>{" "}
+                    Setelah memasukkan password, Anda diminta menyetujui
+                    notifikasi login melalui ponsel.
+                </p>
+
+                <p className="mt-3 text-sm font-medium text-ink-brand">
+                    Ingat: Setujui hanya permintaan login yang memang Anda mulai sendiri.
                 </p>
             </div>
+
 
             {/* Stage 02: Elevated Hero Simulator */}
             <section
